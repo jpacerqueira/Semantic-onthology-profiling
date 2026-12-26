@@ -1,0 +1,27 @@
+# docker compose up --build   then open http://localhost:8080
+services:
+  app:
+    build: { context: ., target: app }
+    ports: ["127.0.0.1:${PORT:-8080}:8080"]   # this machine only: the app has no login
+    environment:
+      WORKSPACE: /workspace
+      KIROGRAPH_URL: http://kirograph:7070
+    volumes: ["matters:/workspace"]
+    networks: [inside, outside]
+    depends_on:
+      kirograph: { condition: service_healthy }
+    restart: unless-stopped
+
+  kirograph:
+    build: ./bridge
+    volumes: ["matters:/workspace"]
+    networks: [inside]                        # no published port and no way out to the internet
+    init: true
+    restart: unless-stopped
+
+volumes:
+  matters:
+
+networks:
+  inside: { internal: true }
+  outside:

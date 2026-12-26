@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local matters, if WORKSPACE points here
+workspace/
+.DS_Store
