@@ -9,7 +9,7 @@ from nicegui import ui
 
 from .. import store
 
-FIRM = "Harrow & Finch LLP"
+FIRM = "The Law M&A Experts LLP"
 
 CSS = """
 @font-face { font-family: "Atkinson Next"; src: url(/static/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }

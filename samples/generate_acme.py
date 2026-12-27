@@ -277,7 +277,7 @@ def documents(revenue: float):
          ["Operating profit", "410", "455", "530"], ["Net debt", "2,900", "3,250", "3,600"]],
         ("4. Operations", "Every order passes a credit check before approval. All purchase orders above £10,000 are approved by the Finance Director.",
          "The factory manufactures springs and launch equipment to order. Anvils and safety products are shipped from stock at the Mesa Yard warehouse."),
-        ("5. Advisers", "Harrow &amp; Finch LLP acts for the Purchaser. The Purchaser intends to acquire the entire issued share capital of the Company."),
+        ("5. Advisers", "The Law M&amp;A Experts LLP acts for the Purchaser. The Purchaser intends to acquire the entire issued share capital of the Company."),
     ])
     pdf(OUT / "Master Supply Agreement - Coyote Industries.pdf", "Master Supply Agreement", [
         "This agreement is dated 14 March 2023 and is made between THE-ACME-CORP-LTD (the \"Supplier\") and Coyote Industries plc (the \"Customer\").",

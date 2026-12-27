@@ -2,7 +2,7 @@
 
 Give it the Excel, CSV, PDF and Word files of a company. It works out what the business is, how its processes really run, and which statements its own data contradicts. The result is a business ontology: a graph with evidence behind every part, stored in a [KiroGraph](https://www.npmjs.com/package/kirograph) database that people and agents can query.
 
-The example is a fictitious law firm, Harrow & Finch LLP, reviewing **THE-ACME-CORP-LTD** for an acquisition. The company, its people and its files are invented.
+The example is a fictitious law firm, The Law M&A Experts LLP, reviewing **THE-ACME-CORP-LTD** for an acquisition. The company, its people and its files are invented.
 
 ![Summary of THE-ACME-CORP-LTD with findings, evidence and tested statements](docs/images/2-summary.png)
 

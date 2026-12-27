@@ -28,6 +28,7 @@ def test_identity(acme):
     assert m["identity"]["name"] == "THE-ACME-CORP-LTD"
     assert m["identity"]["sector"] == "Manufacturing"
     assert m["identity"]["as_of"] == "2026-11-30"
+    assert {"name": "The Law M&A Experts LLP", "role": "Adviser"} in m["identity"]["advisers"]
     assert {p["name"] for p in m["processes"]} == {"Order to Cash", "Procure to Pay", "Claim Handling"}
 
 
