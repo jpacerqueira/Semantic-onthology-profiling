@@ -143,6 +143,8 @@ flowchart LR
 - `bridge/`: a small server that runs KiroGraph and passes questions to it.
 - `samples/`: the ACME files, and the script that generates them with the issues it plants.
 
+To rebuild or extend this project, start with [transfer-skills/](transfer-skills/README.md). It holds the C4 architecture, the design knowledge and skills for AI agents.
+
 ### Tests
 
 ```sh
